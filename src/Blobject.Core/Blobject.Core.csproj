@@ -32,7 +32,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<PackageReference Include="System.Text.Json" Version="10.0.12" />
+		<PackageReference Include="System.Text.Json" Version="10.0.16" />
 		<PackageReference Include="Timestamps" Version="1.0.13" />
 	</ItemGroup>
 
