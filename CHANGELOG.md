@@ -4,6 +4,14 @@
 
 v6.1.x
 
+### All packages v6.1.4
+
+- Security: `System.Text.Json` 10.0.12 -> 10.0.16 (`Blobject.Core`), resolving CVE-2026-128145 / GHSA-jhxf-6qff-p2jg, a denial of service through crafted JSON.  Applications that use the in-box `System.Text.Json` should also update their .NET runtime
+
+### All packages v6.1.3
+
+- NuGet packaging fixes: Source Link, repository metadata, and copyright; no functional changes
+
 ### All packages v6.1.2
 
 - Dependency updates: `Timestamps` 1.0.12 -> 1.0.13 (`Blobject.Core`)
